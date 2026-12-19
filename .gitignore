@@ -3,5 +3,6 @@ dist/
 private/
 *.log
 .DS_Store
+.serena
 .vite/
 .claude/settings.local.json
