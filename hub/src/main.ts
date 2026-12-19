@@ -85,7 +85,7 @@ function comingSoonCard(index: number): HTMLLIElement {
   const item = el('li', 'card soon');
   item.style.setProperty('--i', String(index));
   const inner = el('div', 'soon-inner');
-  inner.append(el('span', 'soon-icon', '+'), el('h2', undefined, 'Drīzumā vēl spēles'), el('p', undefined, 'Top jaunas pasaules. Ielūkojies vēlāk!'));
+  inner.append(el('span', 'soon-icon'), el('h2', undefined, 'Drīzumā vēl spēles'), el('p', undefined, 'Top jaunas pasaules. Ielūkojies vēlāk!'));
   item.append(inner);
   item.setAttribute('aria-hidden', 'true');
   return item;
