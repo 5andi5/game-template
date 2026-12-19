@@ -1,5 +1,6 @@
 node_modules/
 dist/
+private/
 *.log
 .DS_Store
 .vite/
