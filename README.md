@@ -7,7 +7,8 @@ Every push to `main` builds all games and publishes them to GitHub Pages, behind
 
 | Game | Folder | URL |
 | --- | --- | --- |
-| Walking Game: drive a cube around a procedural landscape | [`walking-game/`](walking-game/) | `/walking-game/` |
+| Kucēna kopšana (Pet Care): feed, wash, dry, brush and cuddle a puppy for points | [`pet-care/`](pet-care/) | `/pet-care/` |
+| Pastaigu spēle (Walking Game): drive a cube around a procedural landscape | [`walking-game/`](walking-game/) | `/walking-game/` |
 
 ## Repository layout
 
@@ -19,6 +20,8 @@ scripts/build-site.mjs  builds every game + hub into dist/ (what GitHub Pages se
 scripts/games.mjs       finds games: workspaces whose package.json has a "game" field
 .github/workflows/      GitHub Pages deployment
 ```
+
+All player-facing text (games and index page) is in **Latvian**; code, comments and docs are in English.
 
 Each game is an independent Vite project with its own dependencies and source. Games share nothing
 except the root lockfile; one game can upgrade Three.js (or switch to something else entirely)

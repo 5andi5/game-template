@@ -4,11 +4,19 @@
   "version": "0.1.0",
   "type": "module",
   "game": {
-    "title": "Walking Game",
-    "description": "Drive a bouncy orange cube across a procedurally generated landscape of rolling hills, a quiet lake and scattered trees.",
+    "title": "Pastaigu spēle",
+    "description": "Vadi lēkājošu oranžu kubu pa procedurāli ģenerētu ainavu ar pakalniem, mierīgu ezeru un kokiem.",
     "icon": "favicon.svg",
-    "colors": ["#e8833a", "#3f9b5f", "#5fa8e0"],
-    "tags": ["3D", "Exploration", "Three.js"]
+    "colors": [
+      "#e8833a",
+      "#3f9b5f",
+      "#5fa8e0"
+    ],
+    "tags": [
+      "3D",
+      "Izpēte",
+      "Three.js"
+    ]
   },
   "scripts": {
     "dev": "vite",

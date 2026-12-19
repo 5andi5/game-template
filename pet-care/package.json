@@ -1,0 +1,35 @@
+{
+  "name": "pet-care",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "game": {
+    "title": "Kucēna kopšana",
+    "description": "Vienu dienu parūpējies par kucēnu Cepumiņu: pabaro, nomazgā, nosusini, izķemmē un samīļo. Par katru rūpi, kas patiešām vajadzīga, saņem punktus.",
+    "icon": "favicon.svg",
+    "colors": [
+      "#ff8fab",
+      "#ffc46b",
+      "#6fd3c4"
+    ],
+    "tags": [
+      "3D",
+      "Atpūtai",
+      "Mājdzīvnieki"
+    ]
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}

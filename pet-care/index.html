@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="lv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#f3dcc6" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Kucēna kopšana</title>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <header class="top">
+        <div class="left">
+          <a class="back pill" href="../">← Visas spēles</a>
+          <div class="needs pill" aria-label="Vajadzības">
+            <div class="need" data-need="fullness" title="Paēdis"><span>🦴</span><i class="bar"></i></div>
+            <div class="need" data-need="cleanliness" title="Tīrs"><span>🛁</span><i class="bar"></i></div>
+            <div class="need" data-need="grooming" title="Izķemmēts"><span>🪮</span><i class="bar"></i></div>
+            <div class="need" data-need="happiness" title="Laimīgs"><span>💗</span><i class="bar"></i></div>
+          </div>
+        </div>
+        <div class="right">
+          <div class="pill scorebox">
+            <span id="score">0</span><small id="score-label">punkti</small>
+          </div>
+          <div class="pill clock">⏱ <span id="clock">2:30</span></div>
+          <button id="mute" class="pill round" aria-label="Izslēgt skaņu">🔊</button>
+        </div>
+      </header>
+      <nav id="toolbar" class="toolbar" aria-label="Rīki"></nav>
+    </div>
+
+    <div id="fx"></div>
+    <div id="thought" class="thought"></div>
+    <div id="cursor" class="cursor"></div>
+    <div id="toast" class="toast" role="status"></div>
+    <div id="overlay" class="overlay"><div class="card"></div></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

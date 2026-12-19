@@ -22,7 +22,9 @@ const title = document.querySelector<HTMLHeadingElement>('#title')!;
 title.setAttribute('aria-label', site.title);
 document.querySelector('#tagline')!.textContent = site.tagline;
 const n = site.games.length;
-document.querySelector('#count')!.textContent = `${n} ${n === 1 ? 'game' : 'games'} · play in your browser`;
+// Latvian agreement: 1, 21, 31… spēle; everything else spēles.
+const gamesWord = n % 10 === 1 && n % 100 !== 11 ? 'spēle' : 'spēles';
+document.querySelector('#count')!.textContent = `${n} ${gamesWord} · spēlē pārlūkā`;
 
 if (site.sourceUrl) {
   const source = document.querySelector<HTMLAnchorElement>('#source')!;
@@ -66,7 +68,7 @@ function gameCard(game: Game, index: number): HTMLLIElement {
     for (const tag of game.tags) tags.append(el('li', undefined, tag));
     body.append(tags);
   }
-  const play = el('span', 'play', 'Play');
+  const play = el('span', 'play', 'Spēlēt');
   play.insertAdjacentHTML(
     'beforeend',
     '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -83,7 +85,7 @@ function comingSoonCard(index: number): HTMLLIElement {
   const item = el('li', 'card soon');
   item.style.setProperty('--i', String(index));
   const inner = el('div', 'soon-inner');
-  inner.append(el('span', 'soon-icon', '+'), el('h2', undefined, 'More games coming'), el('p', undefined, 'New worlds are being built. Check back soon.'));
+  inner.append(el('span', 'soon-icon', '+'), el('h2', undefined, 'Drīzumā vēl spēles'), el('p', undefined, 'Top jaunas pasaules. Ielūkojies vēlāk!'));
   item.append(inner);
   item.setAttribute('aria-hidden', 'true');
   return item;

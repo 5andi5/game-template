@@ -3,11 +3,12 @@
   "private": true,
   "type": "module",
   "site": {
-    "title": "Game Template",
-    "tagline": "Small browser games, built with Three.js and shipped straight from this repo."
+    "title": "Spēļu darbnīca",
+    "tagline": "Nelielas pārlūka spēles, veidotas ar Three.js un publicētas tieši no šī repozitorija."
   },
   "workspaces": [
     "hub",
+    "pet-care",
     "walking-game"
   ],
   "scripts": {
